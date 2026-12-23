@@ -275,6 +275,13 @@ html, body {
   font-size: 1rem;
 }
 
+.content table caption {
+  caption-side: top;
+  text-align: center;
+  font-weight: 700;
+  padding-bottom: 0.6em;
+}
+
 .content thead th {
   background: #d9d9d9;
   color: #222;
